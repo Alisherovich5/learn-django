@@ -1,0 +1,25 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>
+        {% block title %}
+        {% endblock %}
+    </title>
+</head>
+<body>
+<header style="display: flex; align-items: center; justify-content: center; gap: 10px">
+    <a style="color: #1b1b1b !important;" href="{% url 'home' %}">Bosh Sahifa</a>
+    <a href="{% url 'contact' %}">Contact</a>
+    <a href="{% url 'about' %}">Biz Haqimizda</a>
+</header>
+
+
+<h1>
+    {% block content %}
+    {% endblock %}
+</h1>
+
+</body>
+</html>
